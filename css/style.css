@@ -17,6 +17,12 @@
     0 4px 6px -4px rgb(0 0 0 / 0.1);
   --radius: 8px;
   --radius-lg: 12px;
+  --gradient-primary: linear-gradient(
+    135deg,
+    #60a5fa 0%,
+    #2563eb 50%,
+    #1d4ed8 100%
+  );
 }
 
 * {
@@ -45,7 +51,7 @@ body {
   align-items: center;
   height: 7rem;
   width: 100%;
-  padding: 0 4rem;
+  padding: 0 5rem;
   position: fixed;
   top: 0;
   z-index: 1000;
@@ -58,6 +64,9 @@ body {
   font-size: 2.2rem;
   font-weight: 700;
   color: var(--color-primary);
+  display: flex;
+  align-items: center;
+
   text-decoration: none;
 }
 
@@ -96,16 +105,16 @@ body {
 /* Header */
 .header {
   min-height: 100vh;
-  background: var(--bg-primary);
+  /* background: var(--bg-primary); */
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding-top: 7rem;
+  /* padding-top: 9rem; */
 }
 
 .header__title {
-  max-width: 110rem;
+  max-width: 130rem;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 8rem;
@@ -114,22 +123,37 @@ body {
 }
 
 .header__content h1 {
-  font-size: 5.2rem;
-  line-height: 1.1;
-  font-weight: 700;
+  font-size: 5.5rem;
+  line-height: 1.35;
+  /* font-weight: 700;
   margin-bottom: 2.4rem;
-  color: var(--text-primary);
+  color: var(--text-primary); */
 }
 
-.header__content .highlight {
-  color: var(--color-primary);
+.highlight {
+  position: relative;
+  display: inline-block; /* <== Add this */
+}
+
+.highlight::after {
+  display: block;
+  content: "";
+  position: absolute;
+  bottom: 0px;
+  left: 0px;
+  height: 100%;
+  width: 100%;
+  z-index: -1;
+  opacity: 0.7;
+  transform: scale(1.07, 1.05) skewX(-15deg);
+  background-image: var(--gradient-primary);
 }
 
 .header__content h4 {
   font-size: 2rem;
-  font-weight: 400;
+  font-weight: 500;
   color: var(--text-secondary);
-  margin-bottom: 3.6rem;
+  margin: 3.6rem 0;
   line-height: 1.5;
 }
 
@@ -137,34 +161,22 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 0.8rem;
-  background: var(--color-primary);
-  color: white;
-  font-size: 1.5rem;
+  background: none;
+  color: var(--color-primary);
+  font-size: 1.7rem;
   font-family: inherit;
   font-weight: 500;
   border: none;
-  padding: 1.4rem 2.8rem;
-  border-radius: var(--radius);
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 2px;
   cursor: pointer;
   transition: all 0.2s ease;
   text-decoration: none;
 }
 
-.btn:hover {
+/* .btn:hover {
   background: var(--color-primary-dark);
-}
-
-.btn--text {
-  background: transparent;
-  color: var(--text-secondary);
-  border: 1px solid var(--border);
-  margin-left: 1.6rem;
-}
-
-.btn--text:hover {
-  background: var(--bg-light);
-  color: var(--text-primary);
-}
+} */
 
 .header__img {
   width: 100%;
