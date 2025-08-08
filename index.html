@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="shortcut icon" type="image/png" href="img/icon.png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+    <title>Bankist | Simple Digital Banking</title>
+  </head>
+  <body>
+    <header class="header">
+      <nav class="nav">
+        <a href="#" class="nav__logo">Bankist</a>
+        <ul class="nav__links">
+          <li class="nav__item">
+            <a class="nav__link" href="#section--1">Features</a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link" href="#section--2">Operations</a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link" href="#section--3">Testimonials</a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link nav__link--btn btn--show-modal" href="#"
+              >Open account</a
+            >
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header__title">
+        <div class="header__content">
+          <h1>
+            When <span class="highlight">banking</span><br />meets<br /><span
+              class="highlight"
+              >minimalist</span
+            >
+          </h1>
+          <h4>
+            A simpler banking experience for a simpler life. Clean, fast, and
+            secure.
+          </h4>
+          <div>
+            <a href="#section--1" class="btn btn--scroll-to">Learn more</a>
+            <a href="#" class="btn btn--text">Watch demo</a>
+          </div>
+        </div>
+        <div class="header__img">Bank Visualization</div>
+      </div>
+    </header>
+
+    <section class="section" id="section--1">
+      <div class="section__title">
+        <h2 class="section__description">Features</h2>
+        <h3 class="section__header">Everything you need in a modern bank</h3>
+      </div>
+
+      <div class="features">
+        <div class="feature">
+          <div class="feature__icon">💻</div>
+          <h5 class="feature__header">100% Digital Bank</h5>
+          <p class="feature__text">
+            All your banking needs in one simple app. No branches, no paperwork,
+            no complications. Just clean, modern banking.
+          </p>
+        </div>
+
+        <div class="feature">
+          <div class="feature__icon">📊</div>
+          <h5 class="feature__header">Watch Your Money Grow</h5>
+          <p class="feature__text">
+            Smart savings and investment tools that work automatically. Track
+            your progress with clear, simple insights.
+          </p>
+        </div>
+
+        <div class="feature">
+          <div class="feature__icon">💳</div>
+          <h5 class="feature__header">Free Debit Card</h5>
+          <p class="feature__text">
+            Premium debit card with no hidden fees. Use it anywhere in the world
+            with complete peace of mind.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--operations" id="section--2">
+      <div class="section__title">
+        <h2 class="section__description">Operations</h2>
+        <h3 class="section__header">Simple operations for everyone</h3>
+      </div>
+
+      <div class="operations">
+        <div class="operations__tab-container">
+          <button
+            class="operations__tab operations__tab--1 operations__tab--active"
+            data-tab="1"
+          >
+            Instant Transfers
+          </button>
+          <button class="operations__tab operations__tab--2" data-tab="2">
+            Instant Loans
+          </button>
+          <button class="operations__tab operations__tab--3" data-tab="3">
+            Instant Closing
+          </button>
+        </div>
+
+        <div
+          class="operations__content operations__content--1 operations__content--active"
+        >
+          <div class="operations__icon">⚡</div>
+          <h5 class="operations__header">Transfer money instantly</h5>
+          <p class="operations__text">
+            Send money to anyone, anywhere in the world. No fees, no delays.
+            Your transfers arrive in seconds, not days.
+          </p>
+        </div>
+
+        <div class="operations__content operations__content--2">
+          <div class="operations__icon">🏠</div>
+          <h5 class="operations__header">Get loans in minutes</h5>
+          <p class="operations__text">
+            Need funding for your dreams? Our simple loan process gives you
+            instant decisions with fair rates and flexible terms.
+          </p>
+        </div>
+
+        <div class="operations__content operations__content--3">
+          <div class="operations__icon">✓</div>
+          <h5 class="operations__header">Close account anytime</h5>
+          <p class="operations__text">
+            No long procedures or waiting periods. Close your account instantly
+            and get your balance transferred immediately.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--testimonials" id="section--3">
+      <div class="section__title">
+        <h2 class="section__description">Testimonials</h2>
+        <h3 class="section__header">Millions trust Bankist</h3>
+      </div>
+
+      <div class="testimonial">
+        <h5 class="testimonial__header">Best financial decision ever!</h5>
+        <blockquote class="testimonial__text">
+          "Bankist made banking so simple. Everything I need is right there -
+          clean, fast, and reliable. I actually enjoy managing my finances now."
+        </blockquote>
+        <address class="testimonial__author">
+          <div class="testimonial__photo"></div>
+          <div>
+            <h6 class="testimonial__name">Sarah Chen</h6>
+            <p class="testimonial__location">San Francisco, CA</p>
+          </div>
+        </address>
+      </div>
+    </section>
+
+    <section class="section section--sign-up">
+      <div class="section__title">
+        <h3 class="section__header">
+          Ready to join millions of happy customers?
+        </h3>
+      </div>
+      <button class="btn btn--show-modal">Open your free account</button>
+    </section>
+
+    <footer class="footer">
+      <ul class="footer__nav">
+        <li class="footer__item">
+          <a class="footer__link" href="#">About</a>
+        </li>
+        <li class="footer__item">
+          <a class="footer__link" href="#">Pricing</a>
+        </li>
+        <li class="footer__item">
+          <a class="footer__link" href="#">Terms</a>
+        </li>
+        <li class="footer__item">
+          <a class="footer__link" href="#">Privacy</a>
+        </li>
+        <li class="footer__item">
+          <a class="footer__link" href="#">Careers</a>
+        </li>
+        <li class="footer__item">
+          <a class="footer__link" href="#">Contact</a>
+        </li>
+      </ul>
+      <p class="footer__copyright">
+        &copy; 2025 Bankist. Simple banking for everyone.
+      </p>
+    </footer>
+
+    <div class="modal hidden">
+      <button class="btn--close-modal">&times;</button>
+      <h2 class="modal__header">
+        Open your account in
+        <span style="color: var(--color-primary)">5 minutes</span>
+      </h2>
+      <form class="modal__form">
+        <label>First Name</label>
+        <input type="text" placeholder="John" />
+        <label>Last Name</label>
+        <input type="text" placeholder="Doe" />
+        <label>Email Address</label>
+        <input type="email" placeholder="john@example.com" />
+        <button class="btn" type="submit">Next step →</button>
+      </form>
+    </div>
+    <div class="overlay hidden"></div>
+  </body>
+</html>
